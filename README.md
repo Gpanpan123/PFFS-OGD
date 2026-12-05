@@ -1,4 +1,4 @@
-# FFSOGD Official Code
+# PFFS-OGD
 
 Code repository for the paper *[A Physics-Guided Flatness-Aware Fault Sensitive Orthogonal Gradient Descent Framework for Continual Fault Diagnosis Under Strong Noise]*.
 
